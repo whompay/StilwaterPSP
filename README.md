@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1-ffb93d?style=for-the-badge" alt="Version 0.1">
+  <img src="https://img.shields.io/github/v/release/whompay/StilwaterPSP?style=for-the-badge&label=version&color=ffb93d" alt="Newest version">
+  <img src="https://img.shields.io/github/release-date/whompay/StilwaterPSP?style=for-the-badge&label=last%20update&color=ffb93d" alt="Date of the last update">
   <img src="https://img.shields.io/badge/Sony-PSP-2a0f55?style=for-the-badge" alt="Sony PSP">
   <img src="https://img.shields.io/badge/made%20with-Rust-2a0f55?style=for-the-badge" alt="Made with Rust">
 </p>
@@ -11,6 +12,7 @@
 <h3 align="center"><b>Saints Row</b> (2006) on the Sony PSP.<br>The PSP port of <a href="https://github.com/whompay/Stilwater">Stilwater</a>.</h3>
 
 <p align="center">
+  <a href="../../releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
   <a href="BUILDING.md"><b>Build it yourself</b></a> &nbsp;·&nbsp;
   <a href="#install"><b>Install</b></a> &nbsp;·&nbsp;
   <a href="#controls"><b>Controls</b></a> &nbsp;·&nbsp;
@@ -39,8 +41,6 @@
 
 ## Install
 
-**The ready-made download is coming soon.** Until then, you can [build it yourself](BUILDING.md) with a few commands. The steps below are for the download.
-
 You need a Windows 10 or 11 PC, your own **Saints Row** Xbox 360 disc image (World version), and a PSP with custom firmware or the [PPSSPP](https://www.ppsspp.org) emulator.
 
 1. Download `Stilwater PSP Setup.exe` from [Releases](../../releases/latest).
@@ -49,6 +49,10 @@ You need a Windows 10 or 11 PC, your own **Saints Row** Xbox 360 disc image (Wor
 4. On the PSP, start it under **Game > Memory Stick**. In PPSSPP, open `EBOOT.PBP` in the folder you chose.
 
 Setup builds the PSP game from your disc, which takes about 10 minutes, or longer on an older PC. It needs about 8 GB of free space on the PC while it works, and the finished game takes about 650 MB. Windows may say "unknown publisher", because Setup is not signed.
+
+**Updating:** run the newer Setup and choose the same folder. Your saves are kept.
+
+**Rather not run an installer?** [Build it yourself](BUILDING.md) with a few commands.
 
 ## Controls
 
