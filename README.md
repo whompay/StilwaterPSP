@@ -11,7 +11,7 @@
 <h3 align="center"><b>Saints Row</b> (2006) on the Sony PSP.<br>The PSP port of <a href="https://github.com/whompay/Stilwater">Stilwater</a>.</h3>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
+  <a href="BUILDING.md"><b>Build it yourself</b></a> &nbsp;·&nbsp;
   <a href="#install"><b>Install</b></a> &nbsp;·&nbsp;
   <a href="#controls"><b>Controls</b></a> &nbsp;·&nbsp;
   <a href="../../issues"><b>Report a bug</b></a>
@@ -35,9 +35,11 @@
 <p align="center"><sub>Pictures taken in the PPSSPP emulator.</sub></p>
 
 > [!WARNING]
-> **This is version 0.1.** Only the start of the story is in, and this version still needs testing on a real PSP.
+> **This is version 0.1.** Only the start of the story is in, and this version still needs testing on a real PSP. Older versions ran at roughly 15 to 18 FPS on one.
 
 ## Install
+
+**The ready-made download is coming soon.** Until then, you can [build it yourself](BUILDING.md) with a few commands. The steps below are for the download.
 
 You need a Windows 10 or 11 PC, your own **Saints Row** Xbox 360 disc image (World version), and a PSP with custom firmware or the [PPSSPP](https://www.ppsspp.org) emulator.
 
@@ -80,6 +82,10 @@ Setup builds the PSP game from your disc, which takes about 10 minutes, or longe
 ## Your own game files
 
 Setup contains no game artwork, sound or video. It makes them on your PC, from your own disc. Please don't share the finished folder.
+
+## Help out
+
+Pull requests are welcome, above all for speed, missing missions and testing on real PSPs. [BUILDING.md](BUILDING.md) shows how to build it and what is where.
 
 ## Port it to something else
 

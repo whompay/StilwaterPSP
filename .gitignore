@@ -1,0 +1,9 @@
+target
+/dist
+/game
+*.iso
+*.pak
+*.PBP
+.toolchain
+*.wav
+*.bik

@@ -1,0 +1,30 @@
+[package]
+name = "stilwater-psp"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace]
+
+[dependencies]
+glam = { version = "0.30", default-features = false, features = ["libm"] }
+libm = "0.2"
+
+[target.'cfg(not(target_os = "psp"))'.dependencies]
+stilwater-move = { path = "../stilwater/crates/stilwater-move" }
+
+[target.'cfg(target_os = "psp")'.dependencies]
+psp = "=0.3.14"
+# raw-deflate for the SWP1 video frames (src/video.rs), no_std
+miniz_oxide = { version = "0.9", default-features = false }
+
+[profile.release]
+lto = "thin"
+opt-level = 2
+
+# s9 (coord9): vendored psp 0.3.14 with a pooled small-object allocator and OOM / panic
+# logging to ms0:/PSP/stilwater-log.txt (vendor/psp/src/alloc_impl.rs)
+[patch.crates-io]
+psp = { path = "vendor/psp" }
+# s35 look35: libm 0.2.16 with single-precision / hardware versions for the Allegrex (vendor/libm/src/math/psp_fast.rs)
+libm = { path = "vendor/libm" }

@@ -1,0 +1,30 @@
+[package]
+name = "psp-pack"
+description = "Converts the retail Saints Row city (low-detail _al layer, textures, collision) into a PSP pack"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace]
+
+[dependencies]
+sr-formats = { path = "../../../stilwater/crates/sr-formats" }
+sr-chunk = { path = "../../../stilwater/crates/sr-chunk" }
+sr-world = { path = "../../../stilwater/crates/sr-world" }
+sr-collision = { path = "../../../stilwater/crates/sr-collision" }
+sr-character = { path = "../../../stilwater/crates/sr-character" }
+sr-tables = { path = "../../../stilwater/crates/sr-tables" }
+sr-cutscene = { path = "../../../stilwater/crates/sr-cutscene" } # s8 cine8: .cts navpoints for the map icons (hud.rs)
+sr-anim = { path = "../../../stilwater/crates/sr-anim" }
+sr-tree = { path = "../../../stilwater/crates/sr-tree" } # s24 ramp24: cheap trees (trees.rs)
+sr-vehicle = { path = "../../../stilwater/crates/sr-vehicle" } # s7: cars (car_<n>.pak)
+stilwater-move = { path = "../../../stilwater/crates/stilwater-move" }
+glam = "0.30"
+# front end audio (fe_audio.rs); ffmpeg = XMA2 like the desktop exe
+sr-xact = { path = "../../../stilwater/crates/sr-xact" }
+stilwater-audio = { path = "../../../stilwater/crates/stilwater-audio", features = ["ffmpeg"] }
+
+flate2 = "1" # setup189: .swp videos
+
+[profile.release]
+opt-level = 3
