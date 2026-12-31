@@ -3,12 +3,19 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-in%20development-ffb93d?style=for-the-badge" alt="In development">
+  <img src="https://img.shields.io/badge/version-0.1-ffb93d?style=for-the-badge" alt="Version 0.1">
   <img src="https://img.shields.io/badge/Sony-PSP-2a0f55?style=for-the-badge" alt="Sony PSP">
   <img src="https://img.shields.io/badge/made%20with-Rust-2a0f55?style=for-the-badge" alt="Made with Rust">
 </p>
 
 <h3 align="center"><b>Saints Row</b> (2006) on the Sony PSP.<br>The PSP port of <a href="https://github.com/whompay/Stilwater">Stilwater</a>.</h3>
+
+<p align="center">
+  <a href="../../releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
+  <a href="#install"><b>Install</b></a> &nbsp;·&nbsp;
+  <a href="#controls"><b>Controls</b></a> &nbsp;·&nbsp;
+  <a href="../../issues"><b>Report a bug</b></a>
+</p>
 
 <table>
   <tr>
@@ -27,8 +34,33 @@
 
 <p align="center"><sub>Pictures taken in the PPSSPP emulator.</sub></p>
 
-> [!NOTE]
-> **There is no download yet.** The port is still being built. Press **Watch** at the top of this page to hear about the first release.
+> [!WARNING]
+> **This is version 0.1.** Only the start of the story is in, and this version still needs testing on a real PSP.
+
+## Install
+
+You need a Windows 10 or 11 PC, your own **Saints Row** Xbox 360 disc image (World version), and a PSP with custom firmware or the [PPSSPP](https://www.ppsspp.org) emulator.
+
+1. Download `Stilwater PSP Setup.exe` from [Releases](../../releases/latest).
+2. Connect your PSP by USB, or put its memory stick in your PC. Skip this for PPSSPP.
+3. Run Setup, choose your disc image and where to install, and press **Install**.
+4. On the PSP, start it under **Game > Memory Stick**. In PPSSPP, open `EBOOT.PBP` in the folder you chose.
+
+Setup builds the PSP game from your disc, which takes about 10 minutes, or longer on an older PC. It needs about 8 GB of free space on the PC while it works, and the finished game takes about 650 MB. Windows may say "unknown publisher", because Setup is not signed.
+
+## Controls
+
+| Button | On foot | In a car |
+|---|---|---|
+| Stick | Move | Steer |
+| D-pad left / right | Turn the camera | Turn the camera |
+| Cross | Sprint (hold) | Gas |
+| Square | Jump | Brake |
+| Triangle | Shoot, use, enter shops | |
+| Circle | Reload | |
+| L | Aim (hold) | |
+| R | Weapon wheel (hold) | |
+| Start | Pause and map | Pause and map |
 
 ## What works
 
@@ -47,7 +79,7 @@
 
 ## Your own game files
 
-Stilwater PSP contains no game files. As on PC, you will need your own copy of Saints Row.
+Setup contains no game artwork, sound or video. It makes them on your PC, from your own disc. Please don't share the finished folder.
 
 ## Port it to something else
 
